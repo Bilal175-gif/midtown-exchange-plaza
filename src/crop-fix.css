@@ -1,0 +1,13 @@
+/* Keep the architectural hero fully framed at every viewport size. */
+.arrival-photo {
+  object-fit: contain !important;
+  object-position: 50% 100% !important;
+  background: linear-gradient(180deg, #9fc9df 0%, #e6eff0 64%, #d8c2a3 100%);
+}
+
+@media (max-width: 550px) {
+  .arrival-photo {
+    object-fit: contain !important;
+    object-position: 50% 100% !important;
+  }
+}
